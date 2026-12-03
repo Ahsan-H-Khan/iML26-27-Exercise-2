@@ -4,7 +4,7 @@
 
 GUnit is the presenter, visible on the opening slide and all slide footers and recorded as the PDF author. There are twelve main slides paced for five minutes and four backup slides for questions. The main slides explain each operator's prediction goal, input channels, output function, learned parameters and chosen capacity settings before presenting the experiment and results.
 
-| Slide | Topic | Suggested time |
+| Slide | Topic |  time |
 |---|---|---:|
 | 1 | Learn a solution operator, then explain it | 15 s |
 | 2 | FNO task: initial flow to later flow; exact inputs and output | 20 s |
